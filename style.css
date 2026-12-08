@@ -1,5 +1,5 @@
         :root {
-            --bg-color: #050505; /* Глубокий антрацит */
+            --bg-color: #050505;
             --section-bg: #0a0a0a;
             --card-bg: #111111;
             --text-main: #ffffff;
@@ -20,7 +20,7 @@
             line-height: 1.6;
         }
 
-        /* Навигация */
+        
         header {
             position: fixed;
             top: 0; left: 0; width: 100%;
@@ -39,7 +39,7 @@
             display: flex; align-items: center; gap: 12px;
             font-weight: 700; font-size: 1.2rem; letter-spacing: 0.05em;
         }
-            /* кнопка хом */
+           
         .home-button-active {
             display: flex;
             align-items: center;
@@ -127,13 +127,13 @@
             max-width: 600px;
         }
 
-        /* 1. Hero Section с Планетой */
+        /* 1. Hero Section з Планетой */
         .hero {
             min-height: 100vh;
             display: flex; flex-direction: column;
             justify-content: center; align-items: center;
             text-align: center; 
-            padding-top: 100px; /* Учитываем хедер */
+            padding-top: 100px; /* враховуемо хедер */
             background: transparent;
             border-bottom: none;
         }
@@ -154,7 +154,7 @@
             height: 100%;
         }
 
-        /* Затемнение нижнего края Hero для перехода к следующему блоку */
+        /* затемненя нижнього краю  */
         .hero::after {
             content: '';
             position: absolute;
@@ -206,14 +206,14 @@
         }
         .btn-secondary:hover { border-color: var(--text-main); }
 
-        /* Отрегулируем границу второго блока */
+        /* регулируем границю блока */
         .features { 
             background-color: var(--section-bg); 
             border-top: 1px solid var(--accent-border);
         }
         
         :root {
-            --bg-color: #050505; /* Глубокий антрацит */
+            --bg-color: #050505; /* Глибокий антрацит */
             --section-bg: #0a0a0a;
             --card-bg: #111111;
             --text-main: #ffffff;
@@ -253,7 +253,7 @@
 
         .logo-cube { width: 32px; height: 32px; }
 
-        /* Общие стили секций */
+        /* Общи стили секций */
         section {
             padding: 120px 5%;
             border-bottom: 1px solid var(--accent-border);
@@ -378,18 +378,18 @@
             display: flex; justify-content: space-between; align-items: center;
             margin-bottom: 16px; text-align: left;
 
-            max-width: 90%;       /* Ограничиваем блок шириной экрана/родителя */
+            max-width: 90%;       
             box-sizing: border-box;
             
         }
         @media (min-width: 768px) {
             .terminal-box {
-            max-width: 90%; /* Немного сужаем, добавляем отступы по бокам */
+            max-width: 90%; 
            }
         }
         @media (min-width: 1200px) {
           .terminal-box {
-          max-width: 700px; /* Фиксируем максимальную ширину, чтобы на огромных мониторах блок не растягивался во всю ширь */
+          max-width: 700px; 
         }
 }
 
@@ -428,8 +428,8 @@
             white-space: nowrap;
             overflow-x: auto;
 
-            min-width: 0;          /* КРИТИЧЕСКИ ВАЖНО для flexbox: сбрасывает дефолтное min-content */
-            overflow: hidden;      /* Не дает тексту вываливаться наружу */
+            min-width: 0;         
+            overflow: hidden;      /* Не дае тексту вивалитись наповерхню */
             width: 100%;
          }
         
@@ -502,7 +502,7 @@
             footer { flex-direction: column; text-align: center; }
         }
 
-         /* звезды */
+         /* зирки */
         #starfield {
             position: fixed;
             top: 0;
