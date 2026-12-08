@@ -1,8 +1,8 @@
 const canvas2 = document.getElementById('starfield');
   const ctx2 = canvas2.getContext('2d');
 
-  const STAR_COUNT = 500; // Количество звезд
-  const SPEED = 1.2;      // Скорость полета
+  const STAR_COUNT = 500; // килькисть зирок
+  const SPEED = 1.2;      // швидкисть зирок
   let stars = [];
 
   const VIRTUAL_BOUNDS = 2000; 
@@ -159,8 +159,6 @@ const canvas2 = document.getElementById('starfield');
                     const px = x * planetRadius * scale + centerX;
                     const py = y * planetRadius * scale + centerY;
                     
-                    // Альфа зависит от глубины z (дальше = прозрачнее)
-                    // Вычисляем текущее мигание с помощью синусоиды и времени
                     const time = Date.now();
                     const blink = Math.sin(time * node.blinkSpeed + node.blinkPhase);
                     
@@ -179,7 +177,7 @@ const canvas2 = document.getElementById('starfield');
                         ctx.shadowBlur = 10;
                         ctx.shadowColor = 'rgba(255, 255, 255, 0.5)';
                         ctx.fill();
-                        ctx.shadowBlur = 0; // Сброс
+                        ctx.shadowBlur = 0;
                     }
                 }
             }
@@ -236,7 +234,7 @@ copyButtons.forEach(button => {
     const codeElement = terminalBox.querySelector('.code');
     const textToCopy = codeElement.textContent || codeElement.innerText;
 
-    // 2. Копируем текст в буфер обмена
+    // 2. Копируем текст в буфер обмина
     navigator.clipboard.writeText(textToCopy.trim())
       .then(() => {
         const originalSVG = button.innerHTML;
